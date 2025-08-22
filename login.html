@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LoginPage</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.2.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.2.2/dist/ionicons/ionicons.js"
+    ></script>
+    <style>
+      .show-hamitems {
+        right: 0;
+      }
+    </style>
+  </head>
+  <body class="">
+    <section id="navbar" class="fixed top-0 w-full z-[100]">
+      <!-- Navbar -->
+      <nav
+        class="bg-gray-800 text-white px-6 py-4 flex items-center justify-between"
+      >
+        <!-- Site Name -->
+        <div
+          class="text-2xl flex items-center gap-2 font-logo tracking-wide"
+        >
+          <div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              class="size-6"
+            >
+              <path
+                d="M11.7 2.805a.75.75 0 0 1 .6 0A60.65 60.65 0 0 1 22.83 8.72a.75.75 0 0 1-.231 1.337 49.948 49.948 0 0 0-9.902 3.912l-.003.002c-.114.06-.227.119-.34.18a.75.75 0 0 1-.707 0A50.88 50.88 0 0 0 7.5 12.173v-.224c0-.131.067-.248.172-.311a54.615 54.615 0 0 1 4.653-2.52.75.75 0 0 0-.65-1.352 56.123 56.123 0 0 0-4.78 2.589 1.858 1.858 0 0 0-.859 1.228 49.803 49.803 0 0 0-4.634-1.527.75.75 0 0 1-.231-1.337A60.653 60.653 0 0 1 11.7 2.805Z"
+              />
+              <path
+                d="M13.06 15.473a48.45 48.45 0 0 1 7.666-3.282c.134 1.414.22 2.843.255 4.284a.75.75 0 0 1-.46.711 47.87 47.87 0 0 0-8.105 4.342.75.75 0 0 1-.832 0 47.87 47.87 0 0 0-8.104-4.342.75.75 0 0 1-.461-.71c.035-1.442.121-2.87.255-4.286.921.304 1.83.634 2.726.99v1.27a1.5 1.5 0 0 0-.14 2.508c-.09.38-.222.753-.397 1.11.452.213.901.434 1.346.66a6.727 6.727 0 0 0 .551-1.607 1.5 1.5 0 0 0 .14-2.67v-.645a48.549 48.549 0 0 1 3.44 1.667 2.25 2.25 0 0 0 2.12 0Z"
+              />
+              <path
+                d="M4.462 19.462c.42-.419.753-.89 1-1.395.453.214.902.435 1.347.662a6.742 6.742 0 0 1-1.286 1.794.75.75 0 0 1-1.06-1.06Z"
+              />
+            </svg>
+          </div>
+          <span>Visita</span>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <div class="sm:hidden">
+          <button id="menu-btn" class="text-3xl focus:outline-none">
+            &#9776;
+          </button>
+        </div>
+
+        <!-- Nav Links -->
+        <ul
+          id="nav-links"
+          class="hidden sm:flex items-center gap-4 space-x-6 font-medium"
+        >
+          <li><a href="index.html" class="ham-item">Home</a></li>
+          <li>
+            <a href="about.html" class="ham-item">About</a>
+          </li>
+          <li><a href="contact.html" class="ham-item">Contact</a></li>
+          <li><a href="login.html" class="ham-item">Login</a></li>
+          <li><a href="register.html" class="ham-item">Register</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <ul
+        id="mobile-menu"
+        class="w-[50%] sm:hidden flex-col bg-gray-800 text-white px-6 py-4 space-y-4 font-medium fixed -right-[50%] transition-all duration-400 z-50 ease-in-out"
+      >
+        <li><a href="index.html" class="hover:underline">Home</a></li>
+        <li><a href="about.html" class="hover:underline">About</a></li>
+        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+        <li><a href="login.html" class="hover:underline">Login</a></li>
+        <li><a href="register.html" class="hover:underline">Register</a></li>
+      </ul>
+    </section>
+    <main class="flex justify-center py-16">
+      <img
+        src="./images/bg.jpg"
+        alt=""
+        class="fixed -z-1 h-[100vh] w-[100vw] object-cover"
+      />
+      <div
+        class="login-page relative p-4 rounded-3xl bg-white shadow-[0_6px_15px_rgba(0,0,0,0.6)] w-[100%] max-w-[390px] sm:max-w-[470px] my-[40px] overflow-hidden"
+      >
+        <h2 class="text-2xl font-bold text-center mb-4">Login Here</h2>
+        <div class="flex justify-center gap-[5%] mb-6">
+          <button class="top-button">
+            <ion-icon name="logo-google"></ion-icon>
+            Google
+          </button>
+          <button class="top-button">
+            <ion-icon name="logo-facebook"></ion-icon>
+            Facebook
+          </button>
+        </div>
+
+        <form class="space-y-4 p-5">
+          <div class="input-container">
+            <label for="emailLogin" class="input-label">Email </label>
+            <input
+              type="email"
+              id="emailLogin"
+              placeholder="example@gmail.com"
+              class="input"
+              required
+            />
+          </div>
+
+          <div class="input-container">
+            <label for="passwordLogin" class="input-label">Password </label>
+            <input type="password" id="passwordLogin" class="input" required />
+          </div>
+
+          <div class="w-full flex justify-center mt-10">
+            <button type="submit" class="submit-btn">Login</button>
+          </div>
+
+          <p class="w-[100%] text-center">
+            Don't have an Account?
+            <a
+              href="register.html"
+              class="underline text-[#4c5cf0] cursor-pointer"
+              >Sign Up</a
+            >
+          </p>
+        </form>
+      </div>
+    </main>
+
+    <footer class="bg-[#1f2034] text-white py-10 px-[5%]">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols3 gap-8"
+      >
+        <!-- Resources -->
+        <div>
+          <h4 class="text-lg font-semibold mb-3">Resources</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:underline">Blog</a></li>
+            <li><a href="#" class="hover:underline">Tutorials</a></li>
+            <li><a href="#" class="hover:underline">Documentation</a></li>
+            <li><a href="#" class="hover:underline">Downloads</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="text-lg font-semibold mb-3">Contact</h4>
+          <ul class="space-y-2 text-sm">
+            <li>
+              Email:
+              <a href="mailto:admin123@gmail.com" class="hover:underline"
+                >admin123@gmail.com</a
+              >
+            </li>
+            <li>
+              Phone:
+              <a href="tel:+1234567890" class="hover:underline"
+                >+91 34565 78903</a
+              >
+            </li>
+            <li>
+              Address:
+              <span class="block"
+                >123 Education Lane,<br />Business City, IN 12345</span
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Socials -->
+        <div>
+          <h4 class="text-lg font-semibold mb-3">Follow Us</h4>
+          <ul class="flex space-x-4 text-xl">
+            <li>
+              <a href="#" class="hover:text-blue-300" title="Facebook"
+                ><ion-icon
+                  name="logo-facebook"
+                  class="hero-icon-child"
+                ></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-300" title="LinkedIn"
+                ><ion-icon name="logo-linkedin"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-300" title="Instagram"
+                ><ion-icon
+                  name="logo-instagram"
+                  class="hero-icon-child"
+                ></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-300" title="YouTube"
+                ><ion-icon name="logo-youtube"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center text-sm mt-8 border-t border-white/20 pt-4">
+        &copy; 2025 | Website Name. All rights reserved.
+      </div>
+    </footer>
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("show-hamitems");
+      });
+    </script>
+  </body>
+</html>

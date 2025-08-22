@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HomePage</title>
+    <link rel="stylesheet" href="./src/output.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.2.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.2.2/dist/ionicons/ionicons.js"
+    ></script>
+
+    <style>
+      .show-hamitems {
+        right: 0;
+      }
+    </style>
+  </head>
+  <body class="">
+    <section id="navbar" class="fixed top-0 w-full z-[100]">
+      <!-- Navbar -->
+      <nav
+        class="bg-gray-800 text-white px-6 py-4 flex items-center justify-between"
+      >
+        <!-- Site Name -->
+        <div class="text-2xl flex items-center gap-2 font-logo tracking-wide">
+          <div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              class="size-6"
+            >
+              <path
+                d="M11.7 2.805a.75.75 0 0 1 .6 0A60.65 60.65 0 0 1 22.83 8.72a.75.75 0 0 1-.231 1.337 49.948 49.948 0 0 0-9.902 3.912l-.003.002c-.114.06-.227.119-.34.18a.75.75 0 0 1-.707 0A50.88 50.88 0 0 0 7.5 12.173v-.224c0-.131.067-.248.172-.311a54.615 54.615 0 0 1 4.653-2.52.75.75 0 0 0-.65-1.352 56.123 56.123 0 0 0-4.78 2.589 1.858 1.858 0 0 0-.859 1.228 49.803 49.803 0 0 0-4.634-1.527.75.75 0 0 1-.231-1.337A60.653 60.653 0 0 1 11.7 2.805Z"
+              />
+              <path
+                d="M13.06 15.473a48.45 48.45 0 0 1 7.666-3.282c.134 1.414.22 2.843.255 4.284a.75.75 0 0 1-.46.711 47.87 47.87 0 0 0-8.105 4.342.75.75 0 0 1-.832 0 47.87 47.87 0 0 0-8.104-4.342.75.75 0 0 1-.461-.71c.035-1.442.121-2.87.255-4.286.921.304 1.83.634 2.726.99v1.27a1.5 1.5 0 0 0-.14 2.508c-.09.38-.222.753-.397 1.11.452.213.901.434 1.346.66a6.727 6.727 0 0 0 .551-1.607 1.5 1.5 0 0 0 .14-2.67v-.645a48.549 48.549 0 0 1 3.44 1.667 2.25 2.25 0 0 0 2.12 0Z"
+              />
+              <path
+                d="M4.462 19.462c.42-.419.753-.89 1-1.395.453.214.902.435 1.347.662a6.742 6.742 0 0 1-1.286 1.794.75.75 0 0 1-1.06-1.06Z"
+              />
+            </svg>
+          </div>
+          <span>Visita</span>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <div class="sm:hidden">
+          <button id="menu-btn" class="text-3xl focus:outline-none">
+            &#9776;
+          </button>
+        </div>
+
+        <!-- Nav Links -->
+        <ul
+          id="nav-links"
+          class="hidden sm:flex items-center gap-4 space-x-6 font-medium"
+        >
+          <li><a href="index.html" class="ham-item">Home</a></li>
+          <li>
+            <a href="about.html" class="ham-item">About</a>
+          </li>
+          <li><a href="contact.html" class="ham-item">Contact</a></li>
+          <li><a href="login.html" class="ham-item">Login</a></li>
+          <li><a href="register.html" class="ham-item">Register</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <ul
+        id="mobile-menu"
+        class="w-[50%] sm:hidden flex-col bg-gray-800 text-white px-6 py-4 space-y-4 font-medium fixed -right-[50%] transition-all duration-400 z-50 ease-in-out"
+      >
+        <li><a href="index.html" class="hover:underline">Home</a></li>
+        <li><a href="about.html" class="hover:underline">About</a></li>
+        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+        <li><a href="login.html" class="hover:underline">Login</a></li>
+        <li><a href="register.html" class="hover:underline">Register</a></li>
+      </ul>
+    </section>
+
+    <main class="">
+      <!-- ================= HERO SECTION ================= -->
+      <section
+        id="hero-section"
+        class="flex flex-col py-16 items-center min-w-[317px] sm:flex-row-reverse sm:justify-around sm:py-20 sm:px-[6%] md:px-10 bg-[#e7f9ff] relative overflow-hidden"
+      >
+        <!-- Left Card Section -->
+        <section
+          class="min-w-[317px] max-w-[450px] sm:min-w-[380px] increse-Size lg:scale-[1.03] relative"
+        >
+          <div
+            class="grid grid-cols-[1fr_1fr] gap-4 mx-6 mt-6 relative overflow-hidden"
+          >
+           
+            <div
+              class="bg-[linear-gradient(to_top_left,#befbf6,#9aeaff)] w-full rounded-[8px] py-3 px-4 lg:py-4 lg:px-5"
+            >
+              <h2
+                class="flex text-2xl font-bold items-end gap-1 lg:text-[26px]"
+              >
+                4.9
+                <span class="rounded-full overflow-hidden text-amber-500">
+                  <!-- Star Icon -->
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="size-6"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </span>
+              </h2>
+              <p class="text-[14px] max-w-[110px]">2.4K+ Positive Feedback</p>
+            </div>
+
+            <div
+              class="bg-[radial-gradient(at_top_right,#254262,#0ad6cd)] w-full rounded-[8px] py-3 px-4 flex flex-col items-end"
+            >
+              <p class="font-medium text-white">New Users</p>
+              <h1 class="text-[22px] font-medium text-blue-200">80K</h1>
+            </div>
+
+            <div
+              class="bg-[#8de7e38c] col-span-2 w-full h-[200px] max-h-[250px] rounded-[8px]"
+            ></div>
+
+            <!-- Person Image -->
+            <img
+              src="./images/person.png"
+              alt=""
+              class="absolute left-1/2 max-w-[400px] transform -translate-x-1/2"
+            />
+          </div>
+
+          <!-- Decorative Circles -->
+          <div
+            class="circle min-h-[22%] lg:min-h-[25%] aspect-square rounded-full bg-[#4b6386] absolute left-2 -bottom-[40px]"
+          ></div>
+          <div
+            class="circle min-h-[12%] lg:min-h-[13%] aspect-square rounded-full bg-[#b5f7f8] absolute -left-[45px] bottom-[40px]"
+          ></div>
+        </section>
+
+        <!-- Right Text Section -->
+        <section
+          class="self-end py-4 px-8 sm:min-w-[275px] lg:max-w-[537px] mt-10 sm:mt-0 relative z-[10]"
+        >
+          <div>
+            <h1
+              class="text-[36px] font-bold lg:text-[42px] font-roboto-condensed"
+            >
+              Best Solution!
+            </h1>
+            <h2 class="text-[22px] font-medium lg:text-[24px] font-bebas-neue">
+              Your Sample Text here
+            </h2>
+          </div>
+
+          <p class="text-[14px] mt-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. odit
+            voluptate amet repellendus voluptates id praesentium autem! Deserunt
+            ipsa expedita autem.
+          </p>
+
+          <!-- Buttons -->
+          <div class="flex flex-row flex-wrap gap-3 mt-8">
+            <button
+              class="flex min-w-[100px] gap-2 bg-blue-700 h-[34px] rounded-full items-center justify-center text-white"
+            >
+              Explore
+            </button>
+            <button
+              class="h-[34px] relative flex gap-2 bg-blue-700 text-white pr-[24px] rounded-full items-center justify-between min-w-[146px]"
+            >
+              <div
+                class="flex aspect-square bg-white rounded-full h-[85%] items-center justify-center text-black ml-[2px]"
+              >
+                <!-- Arrow Icon -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M16.28 11.47a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06-1.06L14.69 12 7.72 5.03a.75.75 0 0 1 1.06-1.06l7.5 7.5Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+              <span>Learn More</span>
+            </button>
+          </div>
+
+          <!-- Social Icons -->
+          <div
+            class="social-icons flex justify-center sm:justify-start gap-3 mt-10 min-h-[40px] w-full"
+          >
+            <button href="#" class="hero-icon-parent group">
+              <ion-icon
+                name="logo-instagram"
+                class="hero-icon-child"
+              ></ion-icon>
+            </button>
+            <a href="#" class="hero-icon-parent group">
+              <ion-icon name="logo-facebook" class="hero-icon-child"></ion-icon>
+            </a>
+            <a href="#" class="hero-icon-parent group">
+              <ion-icon name="logo-twitter" class="hero-icon-child"></ion-icon>
+            </a>
+          </div>
+        </section>
+      </section>
+
+      <!-- ================= ABOUT US ================= -->
+      <section id="about-us" class="sm:flex items-center sm:pr-[6%] lg:mt-14">
+        <!-- Image Side -->
+        <section
+          class="flex relative py-5 min-h-[250px] h-[60vw] max-h-[300px] sm:max-w-[50%] w-full mt-12"
+        >
+          <div
+            class="w-[150vw] min-h-[200px] max-h-[300px] bg-[#79b4fd] rounded-tr-full rounded-br-full flex justify-end items-center p-3 mr-[20%] sm:mr-0"
+          >
+            <img
+              src="./images/img.jpg"
+              alt=""
+              class="border-1 border-white rounded-full h-full"
+            />
+          </div>
+        </section>
+
+        <!-- Text Side -->
+        <section class="p-8 w-full flex justify-center">
+          <div class="max-w-[400px] sm:max-w-[377px]">
+            <h2 class="heading-1">About Us</h2>
+            <p class="mt-4">
+              "We believe in empowering individuals and organizations through
+              accessible education and effective business solutions..."
+            </p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ================= SERVICES ================= -->
+      <section
+        id="third-section"
+        class="px-8 py-8 sm:px-[6%] lg:py-12 lg:px-16"
+      >
+        <h2 class="heading-1">Services/Solutions</h2>
+        <div class="mt-5 flex flex-wrap gap-5 justify-center">
+          <!-- Service Card -->
+          <div class="home-card-container">
+            <h2 class="text-[22px] font-medium text-white">Heading here</h2>
+            <p class="text-gray-200">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+            <div class="home-card-icon">
+              <ion-icon name="add-outline" class="text-2xl"></ion-icon>
+            </div>
+          </div>
+          <!-- Service Card -->
+          <div class="home-card-container">
+            <h2 class="text-[22px] font-medium text-white">Heading here</h2>
+            <p class="text-gray-200">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+            <div class="home-card-icon">
+              <ion-icon name="add-outline" class="text-2xl"></ion-icon>
+            </div>
+          </div>
+          <!-- Service Card -->
+          <div class="home-card-container">
+            <h2 class="text-[22px] font-medium text-white">Heading here</h2>
+            <p class="text-gray-200">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+            <div class="home-card-icon">
+              <ion-icon name="add-outline" class="text-2xl"></ion-icon>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= IMPORTANT LINKS ================= -->
+      <section
+        id="fourth"
+        class="my-4 py-10 px-8 sm:px-[6%] bg-[#b4f3f4] lg:p-16"
+      >
+        <h2 class="heading-1">Important Links</h2>
+        <div
+          class="impt-links flex flex-col sm:flex-row my-6 gap-8 items-center justify-center sm:justify-around"
+        >
+          <!-- Links Column -->
+          <div class="fourth-links-box">
+            <h3 class="font-medium mb-2">Subject</h3>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+          </div>
+          <!-- Links Column -->
+          <div class="fourth-links-box">
+            <h3 class="font-medium mb-2">Subject</h3>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+            <p>
+              <a href="#" class="fourth-links">This is a sample link</a
+              ><span> -- Title</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TESTIMONIAL ================= -->
+      <section id="fifth" class="flex justify-center px-8 py-4 sm:px-[6%]">
+        <div
+          class="relative flex justify-center before:content-[''] before:absolute before:left-2 before:bottom-0 before:w-[3px] before:h-[60%] before:bg-gray-400 p-6 before:top-1/2 before:-translate-y-1/2 max-w-[680px]"
+        >
+          <p>
+            “This platform has transformed the way we approach both learning and
+            business growth.” — Client Name
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#1f2034] text-white py-10 px-[5%]">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols3 gap-8"
+      >
+        <!-- Resources -->
+        <div>
+          <h4 class="text-lg font-semibold mb-3">Resources</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:underline">Blog</a></li>
+            <li><a href="#" class="hover:underline">Tutorials</a></li>
+            <li><a href="#" class="hover:underline">Documentation</a></li>
+            <li><a href="#" class="hover:underline">Downloads</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="text-lg font-semibold mb-3">Contact</h4>
+          <ul class="space-y-2 text-sm">
+            <li>
+              Email:
+              <a href="mailto:admin123@gmail.com" class="hover:underline"
+                >admin123@gmail.com</a
+              >
+            </li>
+            <li>
+              Phone:
+              <a href="tel:+1234567890" class="hover:underline"
+                >+91 34565 78903</a
+              >
+            </li>
+            <li>
+              Address:
+              <span class="block"
+                >123 Education Lane,<br />Business City, IN 12345</span
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Socials -->
+        <div>
+          <h4 class="text-lg font-semibold mb-3">Follow Us</h4>
+          <ul class="flex space-x-4 text-xl">
+            <li>
+              <a href="#" class="hover:text-blue-300" title="Facebook"
+                ><ion-icon
+                  name="logo-facebook"
+                  class="hero-icon-child"
+                ></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-300" title="LinkedIn"
+                ><ion-icon name="logo-linkedin"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-300" title="Instagram"
+                ><ion-icon
+                  name="logo-instagram"
+                  class="hero-icon-child"
+                ></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-300" title="YouTube"
+                ><ion-icon name="logo-youtube"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center text-sm mt-8 border-t border-white/20 pt-4">
+        &copy; 2025 | Website Name. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("show-hamitems");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ContactPage</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <style>
+      .show-hamitems {
+        right: 0;
+      }
+    </style>
+  </head>
+  <body class="">
+    <section id="navbar" class="fixed top-0 w-full z-[100]">
+      <!-- Navbar -->
+      <nav
+        class="bg-gray-800 text-white px-6 py-4 flex items-center justify-between"
+      >
+        <!-- Site Name -->
+        <div class="text-2xl flex items-center gap-2 font-logo tracking-wide">
+          <div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              class="size-6"
+            >
+              <path
+                d="M11.7 2.805a.75.75 0 0 1 .6 0A60.65 60.65 0 0 1 22.83 8.72a.75.75 0 0 1-.231 1.337 49.948 49.948 0 0 0-9.902 3.912l-.003.002c-.114.06-.227.119-.34.18a.75.75 0 0 1-.707 0A50.88 50.88 0 0 0 7.5 12.173v-.224c0-.131.067-.248.172-.311a54.615 54.615 0 0 1 4.653-2.52.75.75 0 0 0-.65-1.352 56.123 56.123 0 0 0-4.78 2.589 1.858 1.858 0 0 0-.859 1.228 49.803 49.803 0 0 0-4.634-1.527.75.75 0 0 1-.231-1.337A60.653 60.653 0 0 1 11.7 2.805Z"
+              />
+              <path
+                d="M13.06 15.473a48.45 48.45 0 0 1 7.666-3.282c.134 1.414.22 2.843.255 4.284a.75.75 0 0 1-.46.711 47.87 47.87 0 0 0-8.105 4.342.75.75 0 0 1-.832 0 47.87 47.87 0 0 0-8.104-4.342.75.75 0 0 1-.461-.71c.035-1.442.121-2.87.255-4.286.921.304 1.83.634 2.726.99v1.27a1.5 1.5 0 0 0-.14 2.508c-.09.38-.222.753-.397 1.11.452.213.901.434 1.346.66a6.727 6.727 0 0 0 .551-1.607 1.5 1.5 0 0 0 .14-2.67v-.645a48.549 48.549 0 0 1 3.44 1.667 2.25 2.25 0 0 0 2.12 0Z"
+              />
+              <path
+                d="M4.462 19.462c.42-.419.753-.89 1-1.395.453.214.902.435 1.347.662a6.742 6.742 0 0 1-1.286 1.794.75.75 0 0 1-1.06-1.06Z"
+              />
+            </svg>
+          </div>
+          <span>Visita</span>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <div class="sm:hidden">
+          <button id="menu-btn" class="text-3xl focus:outline-none">
+            &#9776;
+          </button>
+        </div>
+
+        <!-- Nav Links -->
+        <ul
+          id="nav-links"
+          class="hidden sm:flex items-center gap-4 space-x-6 font-medium"
+        >
+          <li><a href="index.html" class="ham-item">Home</a></li>
+          <li>
+            <a href="about.html" class="ham-item">About</a>
+          </li>
+          <li><a href="contact.html" class="ham-item">Contact</a></li>
+          <li><a href="login.html" class="ham-item">Login</a></li>
+          <li><a href="register.html" class="ham-item">Register</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <ul
+        id="mobile-menu"
+        class="w-[50%] sm:hidden flex-col bg-gray-800 text-white px-6 py-4 space-y-4 font-medium fixed -right-[50%] transition-all duration-400 z-50 ease-in-out"
+      >
+        <li><a href="index.html" class="hover:underline">Home</a></li>
+        <li><a href="about.html" class="hover:underline">About</a></li>
+        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+        <li><a href="login.html" class="hover:underline">Login</a></li>
+        <li><a href="register.html" class="hover:underline">Register</a></li>
+      </ul>
+    </section>
+
+    <main id="contact" class="py-16 px-6 bg-gray-100 text-gray-900">
+      <section id="contact" class="py-16 px-6 bg-teal-50 text-gray-900">
+        <div class="max-w-6xl mx-auto">
+          <div class="flex flex-col justify-center">
+            <h2
+              class="heading-1 text-3xl sm:text-4xl font-bold mb-4 self-center"
+            >
+              Get in Touch
+            </h2>
+            <p class="text-center text-teal-700 max-w-2xl mx-auto mb-12">
+              Whether you’re a student with questions or a business looking to
+              collaborate, feel free to reach out through any of the options
+              below.
+            </p>
+          </div>
+
+          <!-- Grid for Contact Subsections -->
+          <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Email -->
+            <div
+              class="bg-blue-50 border border-blue-200 shadow-md rounded-lg p-6 hover:shadow-lg transition"
+            >
+              <h3 class="text-xl font-semibold mb-3 text-blue-800">Email Us</h3>
+              <p class="text-blue-700 mb-4">
+                For queries, feedback, or business inquiries, send us an email
+                anytime.
+              </p>
+              <a
+                href="mailto:example@email.com"
+                class="text-blue-600 font-medium hover:underline"
+                >example@email.com</a
+              >
+            </div>
+
+            <!-- Phone -->
+            <div
+              class="bg-green-50 border border-green-200 shadow-md rounded-lg p-6 hover:shadow-lg transition"
+            >
+              <h3 class="text-xl font-semibold mb-3 text-green-800">Call Us</h3>
+              <p class="text-green-700 mb-4">
+                We’re available Monday–Friday from 9:00 AM to 6:00 PM.
+              </p>
+              <a
+                href="tel:+911234567890"
+                class="text-green-600 font-medium hover:underline"
+                >+91 12345 67890</a
+              >
+            </div>
+
+            <!-- Location -->
+            <div
+              class="bg-teal-50 border border-teal-200 shadow-md rounded-lg p-6 hover:shadow-lg transition"
+            >
+              <h3 class="text-xl font-semibold mb-3 text-teal-800">Visit Us</h3>
+              <p class="text-teal-700 mb-4">
+                Our doors are open for discussions, meetings, or a friendly
+                coffee chat.
+              </p>
+              <p class="text-teal-900 font-medium">
+                123 Main Street,<br />Himachal Pradesh, India
+              </p>
+            </div>
+
+            <!-- Social Media -->
+            <div
+              class="bg-blue-50 border border-blue-200 shadow-md rounded-lg p-6 hover:shadow-lg transition sm:col-span-2 lg:col-span-1"
+            >
+              <h3 class="text-xl font-semibold mb-3 text-blue-800">
+                Connect Online
+              </h3>
+              <p class="text-blue-700 mb-4">
+                Stay updated and engaged through our social media channels.
+              </p>
+              <div class="flex gap-4">
+                <a href="#" class="text-blue-500 hover:text-blue-700"
+                  >LinkedIn</a
+                >
+                <a href="#" class="text-green-500 hover:text-green-700"
+                  >Instagram</a
+                >
+                <a href="#" class="text-teal-500 hover:text-teal-700"
+                  >Twitter</a
+                >
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div
+              class="bg-green-50 border border-green-200 shadow-md rounded-lg p-6 hover:shadow-lg transition sm:col-span-2"
+            >
+              <h3 class="text-xl font-semibold mb-3 text-green-800">
+                Send a Message
+              </h3>
+              <form action="#" method="POST" class="space-y-4">
+                <input
+                  type="text"
+                  placeholder="Your Name"
+                  class="w-full p-3 border border-green-300 rounded focus:outline-none focus:border-green-500"
+                  required
+                />
+
+                <input
+                  type="email"
+                  placeholder="Your Email"
+                  class="w-full p-3 border border-green-300 rounded focus:outline-none focus:border-green-500"
+                  required
+                />
+
+                <textarea
+                  placeholder="Your Message"
+                  rows="4"
+                  class="w-full p-3 border border-green-300 rounded focus:outline-none focus:border-green-500"
+                  required
+                ></textarea>
+
+                <button
+                  type="submit"
+                  class="px-6 py-3 bg-teal-600 text-white rounded hover:bg-teal-700 transition"
+                >
+                  Send
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#1f2034] text-white py-10 px-[5%]">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols3 gap-8"
+      >
+        <!-- Resources -->
+        <div>
+          <h4 class="text-lg font-semibold mb-3">Resources</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:underline">Blog</a></li>
+            <li><a href="#" class="hover:underline">Tutorials</a></li>
+            <li><a href="#" class="hover:underline">Documentation</a></li>
+            <li><a href="#" class="hover:underline">Downloads</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="text-lg font-semibold mb-3">Contact</h4>
+          <ul class="space-y-2 text-sm">
+            <li>
+              Email:
+              <a href="mailto:admin123@gmail.com" class="hover:underline"
+                >admin123@gmail.com</a
+              >
+            </li>
+            <li>
+              Phone:
+              <a href="tel:+1234567890" class="hover:underline"
+                >+91 34565 78903</a
+              >
+            </li>
+            <li>
+              Address:
+              <span class="block"
+                >123 Education Lane,<br />Business City, IN 12345</span
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Socials -->
+        <div>
+          <h4 class="text-lg font-semibold mb-3">Follow Us</h4>
+          <ul class="flex space-x-4 text-xl">
+            <li>
+              <a href="#" class="hover:text-blue-300" title="Facebook"
+                ><ion-icon
+                  name="logo-facebook"
+                  class="hero-icon-child"
+                ></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-300" title="LinkedIn"
+                ><ion-icon name="logo-linkedin"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-300" title="Instagram"
+                ><ion-icon
+                  name="logo-instagram"
+                  class="hero-icon-child"
+                ></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-300" title="YouTube"
+                ><ion-icon name="logo-youtube"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center text-sm mt-8 border-t border-white/20 pt-4">
+        &copy; 2025 | Website Name. All rights reserved.
+      </div>
+    </footer>
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("show-hamitems");
+      });
+    </script>
+  </body>
+</html>
