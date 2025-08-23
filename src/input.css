@@ -5,7 +5,7 @@
 
 @layer components {
   .ham-item {
-    @apply hover:underline transition-all duration-200 hover:text-[17px] hover:text-teal-200;
+    @apply hover:underline transition-all duration-200 hover:text-[17px] text-white hover:text-teal-200;
   }
   .hero-icon-parent {
     @apply bg-black/10 backdrop-blur-md rounded-xl border border-black/20 flex justify-center items-center p-1 min-h-[40px] px-2 aspect-square text-[20px];

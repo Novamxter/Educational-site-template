@@ -16,7 +16,7 @@ Each page is built as a separate `.html` file, with a reusable **Navbar** and **
 ## 📸 Screenshots
 
 ### Hero Section
-![Hero](screenshots/Hero-section.png)
+![Hero](screenshots/Hero_section.png)
 
 ### About Page
 ![About](screenshots/about.png)
