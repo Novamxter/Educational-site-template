@@ -922,6 +922,9 @@
   .text-green-800 {
     color: var(--color-green-800);
   }
+  .text-teal-200 {
+    color: var(--color-teal-200);
+  }
   .text-teal-500 {
     color: var(--color-teal-500);
   }
